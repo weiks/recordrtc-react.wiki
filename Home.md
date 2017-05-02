@@ -14,3 +14,4 @@
 * https://ryan-cranfill.github.io/keras-aws-lambda/
 * https://medium.com/@pahud/ecs-task-runner-with-lambda-4594b72ccb Perhaps as a container instead
 * https://www.slideshare.net/fabiandubois/tensorflow-in-production-with-aws-lambda?next_slideshow=1 Perhaps with tensorflow instead
+* https://serverlesscode.com/post/deploy-scikitlearn-on-lamba/ another example, perhaps less promising
