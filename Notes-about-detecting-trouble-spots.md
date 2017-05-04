@@ -4,7 +4,7 @@
 * onset / end (timing)
 * rhythm & tempo
 * effects (vibrato, tremelo, arco, etc)
-* in or out of tune
+* sharp, flat or in tune
 * match to musical score
 
 ## Techniques
