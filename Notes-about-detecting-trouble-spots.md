@@ -5,6 +5,7 @@
 * rhythm & tempo
 * effects (vibrato, tremelo, arco, etc)
 * sharp, flat or in tune
+* volume
 * match to musical score
 
 ## Techniques
